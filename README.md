@@ -6,4 +6,6 @@ AI assistant that answers with citations from the works of Saint Thomas Aquinas 
 - Original Latin text alongside the translation.
 - First Saint Thomas and Scholasticism; then Saint Augustine and Patristics.
 
+Architecture diagrams: [`architecture/`](architecture).
+
 Status: planning.
